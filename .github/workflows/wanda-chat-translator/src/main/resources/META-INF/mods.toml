@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[43,)"
+license="MIT"
+
+[[mods]]
+modId="wanda"
+version="1.0"
+displayName="Wanda Chat Translator"
+description='Minecraft chat çeviri mod.'
